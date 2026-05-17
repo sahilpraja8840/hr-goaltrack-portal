@@ -1,0 +1,8 @@
+{
+  "name": "HR GoalTrack Portal",
+  "description": "A modern HR portal for tracking employee goals, quarterly updates, and performance metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
